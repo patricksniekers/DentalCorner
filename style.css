@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+a {
+    text-decoration: none;
+    color: #000;
+}
+a:hover {
+    border-bottom: 2px solid #80B79E;
+}
+.groene_balk {
+    background-color: #80B79E;
+    height: 40px;
+}
+.groene_titel {
+    color: #80B79E;
+}
+.onze_behandelingen {
+    width: 80%;
+    border-collapse: collapse;
+    color: #80B79E;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+}
+.grijze_tabel {
+    background-color: #E5E5E5;
+    
+}
+.maak_afspraak {
+    background-color: #80B79E;
+    color: #ffffff;
+    text-align: center;
+    font-size: 20px;
+}
+.wachtdienst {
+    background-color: #d5e5dd;
+    padding-left: 40px;
+    font-size: 20px;
+}
